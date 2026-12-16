@@ -1,0 +1,12 @@
+services:
+  frontend:
+    image: parthvasave/devops-docker-frontend:2.3
+    ports:
+      - "127.0.0.1:5001:5001"
+
+  backend:
+    image: parthvasave/devops-docker-backend:2.3
+    environment:
+      REQUEST_ORIGIN: "http://localhost:5001"
+    ports:
+      - "127.0.0.1:8080:8080"
