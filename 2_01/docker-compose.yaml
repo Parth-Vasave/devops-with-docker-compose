@@ -1,0 +1,9 @@
+services:
+  web:
+    image: devopsdockeruh/simple-web-service
+    volumes:
+      - type: bind
+        source: ./log.txt
+        target: /usr/src/app/text.log
+        bind:
+          create_host_path: false
